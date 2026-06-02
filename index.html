@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layouting Navbar</title>
+    <style>
+        * {
+            margin: 0px;
+        }
+        .navbar {
+            width: 100%;
+            height: auto;
+            background-color: #0b0bf3;
+        }
+        li {
+            margin-left: 0px;
+            padding: 2px 0px;
+            height: auto;
+            width: auto;
+            border: 1px solid rgb(88, 84, 84);
+            list-style-type: none;
+            background-color: grey;
+        }
+        a {
+            font-size: 14px;
+            color: azure;
+            text-decoration: none;
+        }
+
+        @media (max-width: 1024px) {
+            li {
+                display: block;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            li {
+                color: azure;
+                display: inline-block;
+                text-decoration: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">TopUp Saldo</a></li>
+            <li><a href="#">History</a></li>
+            <li><a href="#">Setiing</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+    </div>
+</body>
+</html>
