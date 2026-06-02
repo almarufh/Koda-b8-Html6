@@ -1,0 +1,102 @@
+
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        
+        .navbar {
+            height: auto;
+            background-color: blue;
+            padding: 10px 20px;
+        }
+
+        ul {
+            display: flex; 
+            gap: 5px; 
+            margin-bottom: 0px;
+        }
+
+        li {
+            display: flex;
+            height: 35px;
+            background-color: grey;
+            list-style-type: none;
+            padding: 0 12px; 
+            align-items: center;
+            border-radius: 4px;
+        }
+
+        a {
+            font-size: 13px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .search-container input {
+            padding: 6px 10px;
+            font-size: 13px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+        }
+
+        .search-container button {
+            padding: 6px 12px;
+            font-size: 13px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+        }
+
+        .products {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .product {
+            max-width: fit-content;
+            max-height: fit-content;
+            border: 1px solid #e6dddd;
+            border-radius: 8px;
+            background-color: antiquewhite;
+        }
+
+        .product h5 {
+            font-size: 14px;
+        }
+
+        .product p {
+            font-size: 10px;
+            position: relative;
+            margin-left: 2px;
+        }
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .menu-container, .search-container {
+                width: 100%;
+            }
+
+            ul {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .products {
+                flex-direction: column;
+                gap: 3px;
+            }
+
+            li {
+                width: 100%; 
+                justify-content: center;
+            }
+
+            .search-container {
+                margin-top: 15px; 
+                text-align: center;
+            }
+            
+            .search-container form {
+                display: inline-block;
+            }
+        }
